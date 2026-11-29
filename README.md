@@ -11,7 +11,7 @@ Desenvolvedor front-end. Construo sites rápidos, acessíveis e com movimento.
 | **[DGL Telhadista](https://pedroathur29.github.io/DGL-Telhadista/)** · [código](https://github.com/pedroathur29/DGL-Telhadista) | Site de uma empresa real de telhados, com uma casa em 3D | JavaScript, Three.js |
 | **[Arena Pass](https://pedroathur29.github.io/Estadio/)** · [código](https://github.com/pedroathur29/Estadio) | Demonstração de venda de ingressos com estádio 3D interativo (dados fictícios) | React, Three.js, Vite |
 | **[Yutyrannus huali](https://pedroathur29.github.io/mesozoico/)** · [código](https://github.com/pedroathur29/mesozoico) | História contada pela rolagem, com um dinossauro em 3D | JavaScript, 3D |
-| **[Ella's & Co.](https://pedroathur29.github.io/ellaseco/)** · [código](https://github.com/pedroathur29/ellaseco) | Vitrine de uma boutique, com atendimento pelo WhatsApp (protótipo) | HTML, CSS, JavaScript |
+| **[Ella's & Co.](https://pedroathur29.github.io/ellaseco/)** · [código](https://github.com/pedroathur29/ellaseco) | Vitrine de uma boutique, com atendimento pelo WhatsApp (em finalização) | HTML, CSS, JavaScript |
 
 ## Ferramentas que uso
 
