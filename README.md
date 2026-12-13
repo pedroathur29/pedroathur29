@@ -59,7 +59,15 @@ Expedições e refúgios na Islândia, com mapa, atlas e as horas de sol de cada
 <br><br>
 <a href="https://pedroathur29.github.io/Northbound/">Ver o site</a> · <a href="https://github.com/pedroathur29/Northbound">Código</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://pedroathur29.github.io/MotionTheory/"><img src="https://pedroathur29.github.io/portfolio/assets/img/projetos/motiontheory-inicio-640.webp" alt="Tela inicial do Motion Theory" width="100%"></a>
+<h3>Motion Theory</h3>
+Estudo interativo sobre movimento: uma forma em 3D atravessa sete capítulos. Projeto conceitual, em inglês.
+<br><br>
+<code>TypeScript</code> <code>React</code> <code>Three.js</code>
+<br><br>
+<a href="https://pedroathur29.github.io/MotionTheory/">Ver o site</a> · <a href="https://github.com/pedroathur29/MotionTheory">Código</a>
+</td>
 </tr>
 </table>
 
