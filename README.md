@@ -49,6 +49,18 @@ Marca de skincare contada em cenas conforme a rolagem. Projeto conceitual, com m
 <a href="https://pedroathur29.github.io/AURELLE/">Ver o site</a> · <a href="https://github.com/pedroathur29/AURELLE">Código</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://pedroathur29.github.io/Northbound/"><img src="https://pedroathur29.github.io/portfolio/assets/img/projetos/northbound-inicio-640.webp" alt="Tela inicial da Northbound" width="100%"></a>
+<h3>Northbound</h3>
+Expedições e refúgios na Islândia, com mapa, atlas e as horas de sol de cada mês. Projeto conceitual, com marca fictícia.
+<br><br>
+<code>JavaScript</code> <code>GSAP</code> <code>Vite</code>
+<br><br>
+<a href="https://pedroathur29.github.io/Northbound/">Ver o site</a> · <a href="https://github.com/pedroathur29/Northbound">Código</a>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 Também fiz [Yutyrannus huali](https://pedroathur29.github.io/mesozoico/), uma história contada pela rolagem com um dinossauro em 3D ([código](https://github.com/pedroathur29/mesozoico)).
